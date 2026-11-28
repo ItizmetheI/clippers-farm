@@ -1,0 +1,5 @@
+:root{--ink:#16141f;--muted:#5c5870;--bg:#f6f5fa;--accent:#e2204f}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:680px;margin:0 auto;padding:48px 20px}
+h1{font-size:2rem;margin:0 0 .25em}h2{font-size:1.15rem;margin-top:2em}
+nav a{color:var(--accent);margin-right:1em}p,li{color:var(--muted)}
